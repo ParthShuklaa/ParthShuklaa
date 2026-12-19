@@ -21,6 +21,22 @@ I help teams close that gap: choosing the right AI use cases, building the skill
 
 ---
 
+## AgentOps Lab — Multi-cloud AI engineering portfolio
+
+A personal, independent hands-on portfolio exploring model selection, agent engineering, governance, evaluation and cloud delivery across Azure, Google Cloud and local AI environments. This is a **work-in-progress roadmap**, not a claim of completed or production-ready deployments.
+
+| Rank | Planned project | Platform | Status |
+|---|---|---|---|
+| 1 | Enterprise Agent Evaluation & Governance Studio | Azure + GCP | Planned — flagship |
+| 2 | Multi-Cloud FinOps AI Agent | Azure + GCP | Planned |
+| 3 | LLM vs SLM Model Benchmarking Lab | Local AI + Azure + GCP | Planned |
+| 4 | Enterprise RAG & MCP Knowledge Agent | Azure + GCP | Planned |
+| 5 | AI-Powered SDLC & Capstone Assessment Platform | Azure + GitHub | Planned |
+
+The initial MVP will combine provider adapters, a model benchmark, governed agent workflows, regression tests and trace evidence. Demos will use synthetic data, with mock and live results explicitly distinguished. Deployment and benchmark results will be published after verification.
+
+---
+
 ## 🧭 What I help organisations with
 
 - **AI adoption strategy** — discovery, use-case prioritisation, business value and ROI
